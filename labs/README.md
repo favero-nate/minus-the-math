@@ -1,4 +1,8 @@
-Lab numbers correspond to the textbook chapter I recommend pairing them with, though for some labs there is lots of flexibility. I generally spend two weeks on Ch. 3, hence a three-part lab for that week.
+There are now Companion Guides available for Stata and R:
+ - Stata: https://favero-nate.github.io/companion-guides/stata
+ - R: href="https://favero-nate.github.io/companion-guides/r
+
+The lab numbering was created from the 1st edition of my textbook, based on the textbook chapter I saw as a natural pairing. For some labs, there is lots of flexibility. I generally spent two weeks on Ch. 3 (1st edition), hence a three-part lab for that week.
 
 Data files are not shown here because I point to them (often directly loading them in) within each script file.
 
@@ -17,7 +21,7 @@ Data files are not shown here because I point to them (often directly loading th
  - Lab 12: comparing means through t-tests, ANOVA, & regression (data: Big 5 personality traits)
  - Lab 13: linear probability models; comparing t-tests, ANOVA, chi-squared tests (contingency tables), & regression (data: labor force survey)
 
-A few of these labs are also available in R. I hope to add more R versions in the future. If you translate one of my examples into R and would like to post it here, please email me! (contact info: https://nathanfavero.com)
+Some (but not all) labs are available in R. If you translate one of my Stata examples into R and would like to post it here, please email me! (contact info: https://nathanfavero.com)
 
 Additional Stata examples can be found among the lectures and their data files: https://github.com/favero-nate/minus-the-math/tree/main/lecture_slides
 
